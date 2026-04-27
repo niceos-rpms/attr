@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://savannah.nongnu.org/projects/attr"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "attr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "attr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c67e73ce3eb8e5de44ab9fbebc5bbc9db1485ad4318a90b70f60b97526ba0b91"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "017b5cf7a15714e02f140bdeeeb7a4ba7a40e6191963416b5141709b8f175f27"
+        }
+      ],
+      "purl": "pkg:rpm/attr@2.5.2-1",
+      "type": "library",
+      "version": "2.5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39bf67452fa41d0948c2197601053f48b3d78a029389734332a6309a680c6c87"
+        }
+      ],
+      "name": "attr-2.5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "attr-2.5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://savannah.nongnu.org/projects/attr"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "attr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "attr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c67e73ce3eb8e5de44ab9fbebc5bbc9db1485ad4318a90b70f60b97526ba0b91"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "017b5cf7a15714e02f140bdeeeb7a4ba7a40e6191963416b5141709b8f175f27"
+        }
+      ],
+      "purl": "pkg:rpm/attr@2.5.2-1",
+      "type": "library",
+      "version": "2.5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

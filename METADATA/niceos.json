@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:attr:attr:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "libattr = 2.5.2-1",
+      "libattr-devel = 2.5.2-1"
+    ],
+    "Requires": [
+      "attr = 2.5.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/attr@2.5.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "017b5cf7a15714e02f140bdeeeb7a4ba7a40e6191963416b5141709b8f175f27",
+  "metadata_format": 2,
+  "package_dir": "attr",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/attr.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "attr-2.5.2.tar.gz",
+        "gost12": "19ce14ab2e1c839c7023b1e53ef39e8f071be985dee51c830d44737a994410bf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "attr-2.5.2.tar.gz",
+        "remote_url": "https://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz",
+        "sha256": "39bf67452fa41d0948c2197601053f48b3d78a029389734332a6309a680c6c87",
+        "size": 492539,
+        "token": "https://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz",
+        "wanted": "attr-2.5.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.5.2-1",
+    "gost12": "c77d802d5bec1c038b1b978ab29546763262a27a015e15f1ceed473fb414775c",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "attr",
+    "preprocessed_sha256": "d7ff078a18872d384a284ee1ce3f676248e9bf4bb972c64096c089557cbade64",
+    "release": "1",
+    "sha256": "c67e73ce3eb8e5de44ab9fbebc5bbc9db1485ad4318a90b70f60b97526ba0b91",
+    "summary": "Utilities for managing extended file attributes",
+    "url": "https://savannah.nongnu.org/projects/attr",
+    "version": "2.5.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.savannah.gnu.org",
+      "savannah.nongnu.org"
+    ]
+  }
+}
